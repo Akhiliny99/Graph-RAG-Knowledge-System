@@ -1,0 +1,26 @@
+[
+  {
+    "doc_id": "doc1",
+    "source": "doc1",
+    "chunk_index": 0,
+    "text": "LangGraph is a framework developed by LangChain for building stateful multi-agent applications. It represents workflows as graphs of nodes and edges, supporting loops and conditional branching, which distinguishes it from simple linear chains. LangGraph is commonly used to build research agents and customer support bots."
+  },
+  {
+    "doc_id": "doc2",
+    "source": "doc2",
+    "chunk_index": 0,
+    "text": "Neo4j is a graph database that stores data as nodes and relationships. It is used for graph-based reasoning, fraud detection, and recommendation systems. Neo4j integrates with Python applications through its official driver, and supports the Cypher query language for graph traversal."
+  },
+  {
+    "doc_id": "doc3",
+    "source": "doc3",
+    "chunk_index": 0,
+    "text": "GraphRAG combines vector similarity search with knowledge graph traversal to improve retrieval-augmented generation. Unlike traditional RAG, which relies solely on embedding similarity, GraphRAG uses entity relationships stored in a graph database like Neo4j to answer multi-hop questions that pure vector search cannot resolve."
+  },
+  {
+    "doc_id": "doc4",
+    "source": "doc4",
+    "chunk_index": 0,
+    "text": "The Model Context Protocol (MCP) is a standard for connecting AI applications to external tools and data sources. MCP servers expose tools that AI agents can call, similar to how LangGraph agents use tools within a graph workflow. MCP was introduced to standardize how LLM applications integrate with external systems."
+  }
+]
